@@ -9,11 +9,7 @@ export default function Hero() {
         <h1>Priyam Chakraborty.</h1>
         <h2>Ideas made useful. Experiences made human.</h2>
         <p className="hero-copy">
-          I bring a builder&apos;s mindset and a consultant&apos;s perspective to web
-          engineering and digital product challenges. With 13+ years of experience,
-          I help teams shape ideas, build useful web applications, and create
-          thoughtful digital experiences people want to come back to. I&apos;m always
-          learning, always evolving, and always looking for a better way forward.
+          I bring a builder&apos;s mindset and a consultant&apos;s perspective to web engineering and digital product challenges. With over a decade and a half of experience, I help teams shape ideas, build useful web applications, and create thoughtful digital experiences people want to come back to. I&apos;m always learning, always evolving, and always looking for a better way forward.
         </p>
 
         <div className="hero-badges">

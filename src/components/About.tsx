@@ -38,23 +38,15 @@ export default function About() {
 
         <div className="card about-card">
           <p className="about-lead">
-            I believe the best digital work starts by asking better questions.
-            As a <strong>web engineer and technology consultant</strong>, I connect
-            vision with execution, helping turn good ideas into digital products
-            and web experiences that feel simple, useful, and lasting.
+            I believe the best digital work starts by asking better questions. As a <strong>web engineer and technology consultant</strong>, I connect vision with execution, helping turn good ideas into digital products and web experiences that feel simple, useful, and lasting.
           </p>
 
           <p>
-            I enjoy the space where people, design, and technology meet. Sometimes
-            that means getting hands-on and building something from the ground up.
-            Other times it means bringing clarity to a challenge, helping a team
-            find its direction, or making an existing experience work better.
+            I enjoy the space where people, design, and technology meet. Sometimes that means getting hands-on and building something from the ground up. Other times it means bringing clarity to a challenge, helping a team find its direction, or making an existing experience work better.
           </p>
 
           <p>
-            What keeps me going is the possibility of doing things differently.
-            I&apos;m always exploring new ideas and tools, staying open to change,
-            and looking for thoughtful ways to make what comes next even better.
+            What keeps me going is the possibility of doing things differently. I&apos;m always exploring new ideas and tools, staying open to change, and looking for thoughtful ways to make what comes next even better.
           </p>
 
           <div className="about-pillars">
@@ -64,8 +56,7 @@ export default function About() {
                 <h3>The Engineer</h3>
               </div>
               <p>
-                I turn ambitious ideas into dependable digital experiences,
-                balancing the details people notice with the foundations they don&apos;t.
+                I turn ambitious ideas into dependable digital experiences, balancing the details people notice with the foundations they don&apos;t.
               </p>
               <ul className="pillar-tags">
                 <li>React / Next.js</li>
@@ -82,8 +73,7 @@ export default function About() {
                 <h3>The Designer</h3>
               </div>
               <p>
-                I look for the human side of every challenge, bringing clarity,
-                intention, and a sense of ease to the way things look and feel.
+                I look for the human side of every challenge, bringing clarity, intention, and a sense of ease to the way things look and feel.
               </p>
               <ul className="pillar-tags">
                 <li>Figma</li>
@@ -100,8 +90,7 @@ export default function About() {
                 <h3>The Consultant</h3>
               </div>
               <p>
-                I help people see the bigger picture, find common ground, and move
-                forward with confidence when the next step isn&apos;t obvious.
+                I help people see the bigger picture, find common ground, and move forward with confidence when the next step isn&apos;t obvious.
               </p>
               <ul className="pillar-tags">
                 <li>Tech Strategy</li>
